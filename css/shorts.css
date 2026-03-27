@@ -1,0 +1,18 @@
+/* 过时了 */
+#trending-guide-item {
+	display: none;
+}
+
+/* 过时了 */
+#appbar-nav li:nth-child(2) {
+	display: none !important;
+}
+
+/* 带标题的侧边栏 */
+ytd-guide-section-renderer:nth-child(1) #items > ytd-guide-entry-renderer:nth-child(2) {
+	display: none;
+}
+/* 打开开发者窗口，侧边栏没有标题了 */
+ytd-mini-guide-renderer #items ytd-mini-guide-entry-renderer:nth-child(2) {
+	display: none !important;
+}

@@ -1,0 +1,4 @@
+/* 从第二个元素开始的所有子元素*/
+ytd-guide-section-renderer:nth-child(n+2) {
+	display: none !important;
+}
