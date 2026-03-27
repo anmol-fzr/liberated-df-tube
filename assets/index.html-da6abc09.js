@@ -14752,40 +14752,6 @@ function qv() {
           }),
         ],
       }),
-      x &&
-        W("div", {
-          className: "centerText timeUsage",
-          children: ve("span", {
-            children: [
-              "Today's usage time: ",
-              l,
-              " /",
-              " ",
-              y ? "∞" : `${sh / (60 * 60 * 1e3)}h`,
-            ],
-          }),
-        }),
-      x &&
-        ve("div", {
-          id: "licenseType",
-          className: "centerText",
-          children: [
-            "Subscription Status:",
-            " ",
-            D === ei.MONTHLY
-              ? W("span", { className: "blueText", children: "Monthly" })
-              : D === ei.YEARLY
-                ? W("span", { className: "greenText", children: "Yearly" })
-                : D === ei.ONETIME
-                  ? W("span", { className: "goldenText", children: "Lifetime" })
-                  : pe
-                    ? W("span", {
-                        className: "grayText",
-                        children: "Loading...",
-                      })
-                    : W("span", { className: "grayText", children: "Free" }),
-          ],
-        }),
       ve("h4", {
         className: "toggleOptions noHighlight centerText",
         style: { textAlign: "center", width: "100%" },
